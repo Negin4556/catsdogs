@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Data & Models
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+*.h5
+*.pt
+*.pth
+*.pkl
+*.onnx
+
+# Logs & Environment
+logs/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
